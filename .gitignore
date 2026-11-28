@@ -1,4 +1,10 @@
 node_modules/
+/package-lock.json
+npm-debug.log*
+.env
+.env.local
+.env.*.local
 .DS_Store
 *.bak
+/data/db.json
 data/*.tmp.json
